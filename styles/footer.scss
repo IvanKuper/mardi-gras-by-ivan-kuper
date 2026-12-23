@@ -51,4 +51,9 @@ $bgNewDarkBlue:#1e2738;
     color: white;
 }
 
-
+/* Netlify's free-plan badge sits over the bottom right corner: keep the last line above it */
+@media (max-width: 991.98px) {
+  .font-roboto-p-footer {
+    padding-bottom: 5rem !important;
+  }
+}
