@@ -32,3 +32,8 @@ test("every onclick calls a function that exists", () => {
     for (const [, name] of html.matchAll(/onclick="(\w+)\(/g)) assert.ok(scripts.includes(`function ${name}(`), `${page}: ${name}`);
   }
 });
+
+test("on a phone or tablet the last footer line stays above the badge Netlify adds", () => {
+  const css = fs.readFileSync(path.join(root, "styles/main.css"), "utf8");
+  assert.match(css, /@media \(max-width: 991\.98px\) \{\s*\.font-roboto-p-footer \{\s*padding-bottom: 5rem !important;/);
+});
