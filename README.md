@@ -8,4 +8,4 @@ A multi-page website about the Mardi Gras festival: home, about, media gallery, 
 HTML, CSS and plain JavaScript (quiz, modal, contact form validation).
 
 ## Run locally
-Open `index.html` in a browser.
+Open `index.html` in a browser. Tests: `node --test` (no packages needed).
