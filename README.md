@@ -10,4 +10,4 @@ A multi-page website about the Mardi Gras festival: home, about, media gallery, 
 HTML, Sass (compiled CSS is committed), Bootstrap 5 and plain JavaScript (sponsor modal, contact form validation). The contact form is a demo: it validates input but sends nothing.
 
 ## Run locally
-Open `index.html` in a browser.
+Open `index.html` in a browser. Tests: `node --test` (no packages needed).
